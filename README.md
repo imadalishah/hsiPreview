@@ -62,7 +62,5 @@ Contributions are welcome! Please feel free to:
 ## Note:
 *This project is currently being revised - expect errors and bugs!!!*
 
-If you find this project helpful, please consider giving it a ⭐️
-
 ## References
 [1] J. Gutiérrez-Zaballa, K. Basterretxea, J. Echanobe, M. V. Martínez, and U. Martinez-Corral, "HSI-Drive v2.0: More Data for New Challenges in Scene Understanding for Autonomous Driving," in *2023 IEEE Symposium Series on Computational Intelligence (SSCI)*, Dec. 2023, pp. 207-214, IEEE.
