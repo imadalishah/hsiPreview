@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hsipreview"
+version = "2.0.0"
+description = "Open, preview and inspect hyperspectral cubes in any common format (MAT, ENVI, TIFF, HDF5/NetCDF, FITS, NPY, ...)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Imad Ali Shah" }]
+keywords = ["hyperspectral", "multispectral", "remote sensing", "spectral imaging", "ENVI", "visualization", "dash"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Topic :: Scientific/Engineering :: Visualization",
+    "Framework :: Dash",
+]
+dependencies = [
+    "numpy>=1.21",
+    "scipy>=1.7",
+    "h5py>=3.0",
+    "tifffile>=2021.1",
+    "Pillow>=8.0",
+    "spectral>=0.22",
+    "pandas>=1.3",
+    "dash>=2.11",
+    "plotly>=5.13",
+]
+
+[project.optional-dependencies]
+geo = ["rasterio>=1.3"]          # GeoTIFF band metadata, LZW/JPEG TIFFs, ERDAS .img, JP2, VRT and other GDAL formats
+astro = ["astropy>=5.0"]         # FITS spectral cubes
+codecs = ["imagecodecs"]         # compressed TIFFs without rasterio
+torch = ["torch"]                # .pt / .pth tensors
+all = ["rasterio>=1.3", "astropy>=5.0", "imagecodecs"]
+test = ["pytest>=7", "hdf5storage>=0.1.19", "netCDF4"]
+
+[project.scripts]
+hsipreview = "hsipreview.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/imadalishah/hsiPreview"
+Issues = "https://github.com/imadalishah/hsiPreview/issues"
+
+[tool.setuptools]
+packages = ["hsipreview"]
+
+[tool.setuptools.package-data]
+hsipreview = ["assets/*.css"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]
