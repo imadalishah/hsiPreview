@@ -10,8 +10,7 @@
 hsiPreview is a quick, browser-based viewer for hyperspectral and multispectral images. Point it at a file and it
 works out the format, the dimension order and the wavelengths, then lets you browse bands, build colour
 composites, compare pixel and region spectra and overlay ground-truth labels. It is built for researchers in
-any HSI domain — remote sensing, agriculture and food, medical imaging, microscopy, art and heritage, astronomy, and
-deep-learning benchmarks — and it also gives you a one-line Python loader for the same formats.
+any HSI domains: remote sensing, agriculture and food, medical imaging, microscopy, art and heritage, astronomy, etc. It also gives you a one-line Python loader for the same formats.
 
 ![Indian Pines with ground-truth overlay, class mean spectra and a region of interest](docs/images/overview_labels.png)
 
