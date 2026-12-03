@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
-[![tests](https://github.com/imadalishah/hsiPreview/actions/workflows/tests.yml/badge.svg)](https://github.com/imadalishah/hsiPreview/actions/workflows/tests.yml)
+[![tests](https://github.com/imadalishah/hsiPreview/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/imadalishah/hsiPreview/actions/workflows/tests.yml)
 ![Visitors](https://komarev.com/ghpvc/?username=imadalishah-HSI-Preview&label=Views&color=blue)
 
 
